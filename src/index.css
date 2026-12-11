@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-cinzel: 'Cinzel', serif;
+  --font-rye: 'Rye', cursive;
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --color-leather-900: #1a0f0a;
+  --color-leather-800: #2c1a11;
+  --color-leather-700: #42281a;
+  --color-leather-600: #653b22;
+  --color-amber-gold: #d97706;
+  --color-parchment-100: #fbf8f1;
+  --color-parchment-200: #f4ecdc;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0d0a07;
+  color: #f5eedf;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for western rugged look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #140e0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #472c1c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #754428;
+}
+
+.western-header {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.05em;
+}
+
+.western-script {
+  font-family: 'Playfair Display', serif;
+}
+
+.wood-texture {
+  background-color: #1a110a;
+  background-image: radial-gradient(#291b11 1px, transparent 1px), radial-gradient(#291b11 1px, #1a110a 1px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}

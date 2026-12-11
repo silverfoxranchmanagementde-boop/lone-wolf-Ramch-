@@ -1,0 +1,6 @@
+{
+  "name": "Lone Wolf Western Cowboys - 7 Brothers Ranch",
+  "description": "Experience the legendary 7 Lone Wolf cowboy brothers, their special horses, rustic Arizona cabin, lifestyle music, downloadable photo gallery, fan registration, and AI cowboy creator in Phoenix, Arizona.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
